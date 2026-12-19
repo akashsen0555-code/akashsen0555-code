@@ -22,25 +22,13 @@
 
 ---
 
-## 🛠️ Languages & Tools
+
+## ⚡ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=arduino,blender,c,cpp,css,express,figma,firebase,flutter,gcp,git,html,illustrator,java,js,linux,mongodb,mysql,nodejs,python,react,redux,ts,unity,unreal,vue&perline=14&theme=dark" />
 </p>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akashsen0555-code&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akashsen0555-code&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="60%" src="https://streak-stats.demolab.com?user=akashsen0555-code&theme=tokyonight&hide_border=true" />
-
-</div>
+  
 
 ---
 
